@@ -1,4 +1,4 @@
-[![Hüseyin Uğur Yıldız · Electrical and Electronics Engineering · TED University](profile.svg)](https://huguryildiz.com/)
+[![Hüseyin Uğur Yıldız — Underwater sensor networks, network optimization, quantum links and molecular communication](research-cover.jpg)](https://huguryildiz.com/)
 
 **Associate Professor at TED University · IEEE Senior Member**
 
