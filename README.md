@@ -9,7 +9,7 @@
 
 I use mathematical optimization and machine learning to study routing, resource allocation, energy efficiency, and reliability in wireless ad hoc, underwater acoustic, and UAV-assisted IoT networks. My work also covers entanglement distribution scheduling in quantum networks and digital twins of algae-based molecular communication.
 
-I also develop open-source agentic AI tools for reproducible research: [Paper Lector](https://github.com/huguryildiz/paper-lector) prioritizes papers to read, [Research Graph](https://github.com/huguryildiz/research-graph) links research outputs to their sources, and [IEEE/ACM Paper Writing](https://github.com/huguryildiz/ieee-acm-paper-writing) helps draft and review manuscripts.
+I also develop open-source agentic AI tools for reproducible research.
 
 [Website](https://huguryildiz.com/) · [Google Scholar](https://scholar.google.com/citations?user=nQwHS1gAAAAJ) · [ORCID](https://orcid.org/0000-0002-1556-2634) · [LinkedIn](https://www.linkedin.com/in/huguryildiz/) · [Claude](https://claude.ai/u/huguryildiz)
 
