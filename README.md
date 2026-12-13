@@ -1,8 +1,15 @@
-[![Hüseyin Uğur Yıldız — Underwater sensor networks, network optimization, quantum links and molecular communication](research-cover.jpg)](https://huguryildiz.com/)
+<a href="https://huguryildiz.com/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="research-cover.jpg">
+    <img src="research-cover.webp" alt="Hüseyin Uğur Yıldız — Underwater sensor networks, network optimization, quantum links and molecular communication">
+  </picture>
+</a>
 
 **Associate Professor at TED University · IEEE Senior Member**
 
-I use mathematical optimization and machine learning to study routing, resource allocation, energy efficiency, and reliability in wireless ad hoc, underwater acoustic, and UAV-assisted IoT networks. My work also covers entanglement distribution scheduling in quantum networks and digital twins of algae-based molecular communication. I build open-source tools for reproducible research and interactive engineering simulations.
+I use mathematical optimization and machine learning to study routing, resource allocation, energy efficiency, and reliability in wireless ad hoc, underwater acoustic, and UAV-assisted IoT networks. My work also covers entanglement distribution scheduling in quantum networks and digital twins of algae-based molecular communication.
+
+I also develop open-source agentic AI tools for reproducible research: [Paper Lector](https://github.com/huguryildiz/paper-lector) prioritizes papers to read, [Research Graph](https://github.com/huguryildiz/research-graph) links research outputs to their sources, and [IEEE/ACM Paper Writing](https://github.com/huguryildiz/ieee-acm-paper-writing) helps draft and review manuscripts.
 
 [Website](https://huguryildiz.com/) · [Google Scholar](https://scholar.google.com/citations?user=nQwHS1gAAAAJ) · [ORCID](https://orcid.org/0000-0002-1556-2634) · [LinkedIn](https://www.linkedin.com/in/huguryildiz/) · [Claude](https://claude.ai/u/huguryildiz)
 
