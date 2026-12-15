@@ -30,6 +30,16 @@ I use mathematical optimization and machine learning to study routing, resource 
 | **Molecular communication** | Digital twins of algae-based communication |
 | **Methods** | Mathematical optimization, network optimization and machine learning |
 
+### Selected publications
+
+- M. Çobanlar, **H. U. Yıldız**, V. Khalilpour Akram, O. Dağdeviren, and B. Tavlı, "On the tradeoff between network lifetime and *k*-connectivity-based reliability in UWSNs," *IEEE Internet of Things Journal*, vol. 9, no. 23, pp. 24444–24452, 2022. [doi:10.1109/JIOT.2022.3188558](https://doi.org/10.1109/JIOT.2022.3188558)
+- **H. U. Yıldız**, "Maximization of underwater sensor networks lifetime via fountain codes," *IEEE Transactions on Industrial Informatics*, vol. 15, no. 8, pp. 4602–4613, 2019. [doi:10.1109/TII.2019.2892866](https://doi.org/10.1109/TII.2019.2892866)
+- **H. U. Yıldız**, V. Ç. Güngör, and B. Tavlı, "Packet size optimization for lifetime maximization in underwater acoustic sensor networks," *IEEE Transactions on Industrial Informatics*, vol. 15, no. 2, pp. 719–729, 2019. [doi:10.1109/TII.2018.2841830](https://doi.org/10.1109/TII.2018.2841830)
+- S. Kurt, **H. U. Yıldız**, M. Yiğit, B. Tavlı, and V. Ç. Güngör, "Packet size optimization in wireless sensor networks for smart grid applications," *IEEE Transactions on Industrial Electronics*, vol. 64, no. 3, pp. 2392–2401, 2017. [doi:10.1109/TIE.2016.2619319](https://doi.org/10.1109/TIE.2016.2619319)
+- **H. U. Yıldız**, B. Tavlı, and H. Yanıkömeroğlu, "Transmission power control for link-level handshaking in wireless sensor networks," *IEEE Sensors Journal*, vol. 16, no. 2, pp. 561–576, 2016. [doi:10.1109/JSEN.2015.2486960](https://doi.org/10.1109/JSEN.2015.2486960)
+
+Full list on [Google Scholar](https://scholar.google.com/citations?user=nQwHS1gAAAAJ).
+
 ### Scientific software
 
 | Project | What you can do |
