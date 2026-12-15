@@ -5,7 +5,8 @@
   </picture>
 </a>
 
-**Associate Professor at TED University · IEEE Senior Member**
+**Associate Professor of Electrical Engineering, TED University · IEEE Senior Member**  
+Associate Editor, *IEEE Internet of Things Journal* · Area Editor, *Ad Hoc Networks*
 
 I use mathematical optimization and machine learning to study routing, resource allocation, energy efficiency, and reliability in wireless ad hoc, underwater acoustic, and UAV-assisted IoT networks. My work also covers entanglement distribution scheduling in quantum networks and digital twins of algae-based molecular communication.
 
