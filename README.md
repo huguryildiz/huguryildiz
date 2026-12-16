@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<h1>Hüseyin Uğur Yıldız</h1>
+<h1>Huseyin Ugur Yildiz</h1>
 
 <p><b>Associate Professor of Electrical Engineering</b> · TED University · IEEE Senior Member<br>
 Associate Editor, <i>IEEE Internet of Things Journal</i> · Area Editor, <i>Ad Hoc Networks</i></p>
