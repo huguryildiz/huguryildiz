@@ -1,6 +1,7 @@
 <a href="https://huguryildiz.com/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="research-cover.jpg">
+    <source type="image/avif" srcset="research-cover.avif">
     <img src="research-cover.webp" alt="Hüseyin Uğur Yıldız — Underwater sensor networks, network optimization, quantum links and molecular communication">
   </picture>
 </a>
